@@ -18,7 +18,8 @@ HTML, CSS, Python, Java, Node.js, Spring Boot e bancos de dados, em atividades d
 ## Projetos em destaque
 
 - [API-campo-minado](https://github.com/ishizaka01/API-campo-minado): API REST em Node.js, Express e PostgreSQL para uma plataforma de apostas simulada baseada no Campo Minado, com cadastro, login, saldo, partidas e saque do prêmio. Feita em dupla.
-- [eventhub-banco-de-dados](https://github.com/ishizaka01/eventhub-banco-de-dados): banco de dados PostgreSQL de uma plataforma de gestão de eventos e ingressos. Trabalho final de Banco de Dados II.
+- [eventos-app](https://github.com/ishizaka01/eventos-app): aplicação full stack de gestão de eventos e participantes, com React, Material UI, Spring Boot, banco H2 e autenticação JWT. Trabalho final de Frameworks Web II.
+- [Minha Biblioteca](https://github.com/ishizaka01/minha-biblioteca-flutter): aplicativo mobile de biblioteca de livros, desenvolvido com Flutter e Firebase. Trabalho final de Desenvolvimento Mobile II.
 - [Harry Potter App](https://github.com/ishizaka01/trabalho-final-Frameworks_Web_I): aplicação React que consome a Harry Potter API, com busca, filtros e paginação.
 
 ## Contato
