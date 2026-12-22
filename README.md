@@ -24,4 +24,4 @@ HTML, CSS, Python, Java, Node.js, Spring Boot e bancos de dados, em atividades d
 
 ## Contato
 
-[LinkedIn](https://www.linkedin.com/in/henrique-candido-6720a53b5) | [E-mail](mailto:henriqueishk2007@icloud.com)
+[LinkedIn](https://www.linkedin.com/in/henrique-ishizaka) | [E-mail](mailto:henriqueishk2007@icloud.com) 
